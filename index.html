@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>PesceAzzurro · Report · gennaio – aprile 2026</title>
+<meta name="description" content="Report sintetico delle performance digitali di pesceazzurro.com, pesciutta.it e Pesce Azzurro Shop. Periodo gennaio – aprile 2026.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f6f1e8;
+  --bg-card: #fbf7ef;
+  --ink: #0f2235;
+  --ink-soft: #3d4f63;
+  --ink-faint: #6c7a89;
+  --rule: #d8cfbf;
+  --rule-soft: #e7dfd0;
+  --sea: #1f4263;
+  --sea-light: #2d6a9f;
+
+  --coral: #b85c3d;
+  --coral-soft: #d68d6d;
+  --teal: #2d6a4f;
+  --teal-soft: #5a9276;
+  --bronze: #8a6534;
+  --bronze-soft: #b59370;
+
+  --accent: var(--coral);
+  --accent-soft: var(--coral-soft);
+
+  --max: 1180px;
+  --reading: 680px;
+}
+
+section.chapter-pesceazzurro { --accent: var(--coral); --accent-soft: var(--coral-soft); }
+section.chapter-pesciutta { --accent: var(--teal); --accent-soft: var(--teal-soft); }
+section.chapter-shop { --accent: var(--bronze); --accent-soft: var(--bronze-soft); }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+nav.top {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(246, 241, 232, 0.92);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+nav.top .nav-inner {
+  max-width: var(--max); margin: 0 auto; padding: 14px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap;
+}
+nav.top .brand {
+  font-family: 'Fraunces', serif; font-weight: 500; font-size: 15px;
+  letter-spacing: 0.02em; color: var(--ink);
+  display: flex; align-items: center;
+}
+nav.top .brand .dot {
+  display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--coral); margin: 0 8px 2px 6px; vertical-align: middle;
+}
+nav.top ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }
+nav.top a {
+  color: var(--ink-soft); text-decoration: none;
+  font-size: 13.5px; font-weight: 500; letter-spacing: 0.01em;
+  transition: color 0.2s;
+}
+nav.top a::before {
+  content: ""; display: inline-block;
+  width: 6px; height: 6px; border-radius: 50%;
+  margin-right: 8px; vertical-align: middle; margin-bottom: 2px;
+}
+nav.top a.nav-pa::before { background: var(--coral); }
+nav.top a.nav-pe::before { background: var(--teal); }
+nav.top a.nav-sh::before { background: var(--bronze); }
+nav.top a.nav-syn::before { background: var(--sea); }
+nav.top a:hover { color: var(--ink); }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 32px; }
+.reading { max-width: var(--reading); }
+
+section { padding: 60px 0 30px; }
+section.chapter { padding: 100px 0 60px; border-top: 1px solid var(--rule); }
+section.chapter:first-of-type { border-top: none; }
+
+.eyebrow {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 18px;
+  display: flex; align-items: center; gap: 12px;
+}
+.eyebrow::before {
+  content: ""; width: 32px; height: 1px; background: var(--accent);
+}
+h1 {
+  font-family: 'Fraunces', serif; font-weight: 400;
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.05; letter-spacing: -0.02em; color: var(--ink);
+}
+h2 {
+  font-family: 'Fraunces', serif; font-weight: 400;
+  font-size: clamp(30px, 3.6vw, 44px);
+  line-height: 1.1; letter-spacing: -0.018em;
+  color: var(--ink); margin-bottom: 14px;
+}
+h2 .url {
+  font-family: 'Hanken Grotesk', monospace;
+  font-size: 14px; font-weight: 500; letter-spacing: 0.04em;
+  color: var(--ink-faint); display: block; margin-top: 14px;
+  font-style: normal;
+}
+h3 {
+  font-family: 'Fraunces', serif; font-weight: 500;
+  font-size: 22px; line-height: 1.2;
+  letter-spacing: -0.005em; color: var(--ink);
+  margin: 40px 0 14px;
+}
+h4 {
+  font-family: 'Fraunces', serif; font-weight: 500;
+  font-size: 18px; line-height: 1.25;
+  color: var(--ink); margin-bottom: 12px;
+}
+p { margin-bottom: 18px; color: var(--ink-soft); }
+p strong { color: var(--ink); font-weight: 600; }
+
+p.lede {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 24px 0 0;
+  max-width: 720px;
+}
+
+.hero { padding: 110px 0 70px; position: relative; }
+.hero-meta {
+  display: flex; flex-wrap: wrap; gap: 32px;
+  margin-top: 40px; font-size: 14px; color: var(--ink-faint);
+}
+.hero-meta div { line-height: 1.4; }
+.hero-meta strong {
+  display: block; font-size: 11px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--coral); margin-bottom: 4px; font-weight: 600;
+}
+.hero-meta span { color: var(--ink); font-weight: 500; }
+.hero-rule {
+  height: 1px; background: var(--ink);
+  margin: 56px 0 0; width: 100%;
+}
+
+.index-cards {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 24px; margin-top: 56px;
+}
+@media (max-width: 800px) { .index-cards { grid-template-columns: 1fr; } }
+
+.idx-card {
+  background: var(--bg-card);
+  padding: 28px 26px;
+  border-top: 3px solid;
+  border-radius: 0 0 4px 4px;
+  display: flex; flex-direction: column;
+  text-decoration: none; color: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.idx-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -12px rgba(15, 34, 53, 0.12);
+}
+.idx-card.pa { border-color: var(--coral); }
+.idx-card.pe { border-color: var(--teal); }
+.idx-card.sh { border-color: var(--bronze); }
+.idx-card .idx-eyebrow {
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.idx-card.pa .idx-eyebrow { color: var(--coral); }
+.idx-card.pe .idx-eyebrow { color: var(--teal); }
+.idx-card.sh .idx-eyebrow { color: var(--bronze); }
+.idx-card .idx-title {
+  font-family: 'Fraunces', serif; font-weight: 400;
+  font-size: 22px; line-height: 1.15;
+  letter-spacing: -0.01em; color: var(--ink); margin-bottom: 14px;
+}
+.idx-card .idx-desc {
+  font-size: 14px; line-height: 1.5;
+  color: var(--ink-soft); margin-bottom: 20px; flex-grow: 1;
+}
+.idx-card .idx-num {
+  font-family: 'Fraunces', serif; font-weight: 300;
+  font-size: 30px; line-height: 1; color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.idx-card .idx-num span {
+  display: block;
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--ink-faint); margin-top: 4px;
+}
+
+.kpi-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 0; margin-top: 0;
+}
+.kpi {
+  padding: 32px 24px 32px 0;
+  border-right: 1px solid var(--rule);
+  position: relative;
+}
+.kpi:last-child { border-right: none; padding-right: 0; }
+.kpi:not(:first-child) { padding-left: 24px; }
+.kpi .label {
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink-faint); margin-bottom: 10px;
+}
+.kpi .value {
+  font-family: 'Fraunces', serif; font-weight: 300;
+  font-size: 46px; line-height: 1;
+  letter-spacing: -0.025em; color: var(--ink); margin-bottom: 12px;
+}
+.kpi .delta {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 600;
+  color: var(--accent);
+  background: rgba(184, 92, 61, 0.08);
+  padding: 4px 10px; border-radius: 100px;
+}
+section.chapter-pesciutta .kpi .delta { background: rgba(45, 106, 79, 0.10); }
+section.chapter-shop .kpi .delta { background: rgba(138, 101, 52, 0.10); }
+.kpi .delta::before { content: "↑"; font-size: 14px; }
+.kpi .delta.neutral { color: var(--ink-faint); background: rgba(108, 122, 137, 0.08); }
+.kpi .delta.neutral::before { content: "→"; }
+.kpi .delta-label {
+  display: block; font-size: 12px;
+  color: var(--ink-faint); margin-top: 8px; font-weight: 400;
+}
+
+@media (max-width: 800px) {
+  .kpi-grid { grid-template-columns: 1fr 1fr; }
+  .kpi { border-bottom: 1px solid var(--rule); padding-bottom: 28px; padding-top: 28px; }
+  .kpi:nth-child(2) { border-right: none; padding-right: 0; }
+  .kpi:nth-child(3) { border-right: 1px solid var(--rule); padding-left: 0; }
+  .kpi:nth-child(4) { padding-left: 24px; }
+  .kpi:nth-child(3), .kpi:nth-child(4) { border-bottom: none; }
+  .kpi .value { font-size: 36px; }
+}
+
+table { width: 100%; border-collapse: collapse; margin: 24px 0 32px; font-size: 15px; }
+thead th {
+  text-align: left; font-size: 12px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink-faint); padding: 12px 14px 12px 0;
+  border-bottom: 1px solid var(--ink);
+}
+thead th.num { text-align: right; padding-right: 0; }
+tbody td {
+  padding: 14px 14px 14px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  color: var(--ink-soft); vertical-align: top;
+}
+tbody td.num {
+  text-align: right; padding-right: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink); font-weight: 500;
+}
+tbody td.label { color: var(--ink); font-weight: 500; }
+tbody tr:last-child td { border-bottom: none; }
+
+.callout {
+  background: var(--bg-card);
+  border-left: 2px solid var(--accent);
+  padding: 20px 24px;
+  margin: 28px 0;
+  border-radius: 0 4px 4px 0;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout .tag {
+  font-size: 11px; font-weight: 700;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 8px; display: block;
+}
+.callout.sea { border-left-color: var(--sea); }
+.callout.sea .tag { color: var(--sea); }
+
+.two-col {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 56px; margin: 32px 0;
+}
+@media (max-width: 800px) { .two-col { grid-template-columns: 1fr; gap: 12px; } }
+
+.bars { margin: 24px 0; }
+.bar-row {
+  display: grid; grid-template-columns: 200px 1fr 70px;
+  gap: 16px; align-items: center;
+  padding: 10px 0; font-size: 14px;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.bar-row:last-child { border-bottom: none; }
+.bar-row .name { color: var(--ink); font-weight: 500; }
+.bar-row .track {
+  background: var(--rule-soft); height: 6px;
+  border-radius: 3px; overflow: hidden;
+}
+.bar-row .fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--sea), var(--sea-light));
+  border-radius: 3px;
+}
+.bar-row .fill.warm {
+  background: linear-gradient(90deg, var(--accent), var(--accent-soft));
+}
+.bar-row .val {
+  text-align: right; font-variant-numeric: tabular-nums;
+  font-weight: 600; color: var(--ink);
+}
+@media (max-width: 600px) {
+  .bar-row { grid-template-columns: 130px 1fr 60px; gap: 10px; font-size: 13px; }
+}
+
+.persp-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 32px; margin-top: 32px;
+}
+@media (max-width: 800px) { .persp-grid { grid-template-columns: 1fr; } }
+.persp { border-top: 2px solid var(--ink); padding-top: 18px; }
+.persp .num {
+  font-family: 'Fraunces', serif; font-weight: 300;
+  font-size: 32px; color: var(--accent); line-height: 1;
+  margin-bottom: 14px; letter-spacing: -0.02em;
+}
+.persp h4 {
+  font-family: 'Fraunces', serif; font-weight: 500;
+  font-size: 17px; color: var(--ink);
+  margin-bottom: 10px; line-height: 1.25;
+}
+.persp p { font-size: 14.5px; line-height: 1.55; color: var(--ink-soft); }
+
+.sec-intro {
+  display: grid; grid-template-columns: 200px 1fr;
+  gap: 56px; margin-bottom: 32px; align-items: baseline;
+}
+.sec-intro .num-side {
+  font-family: 'Fraunces', serif; font-weight: 300;
+  font-style: italic; font-size: 16px;
+  color: var(--accent); letter-spacing: 0.04em;
+}
+.sec-intro p { margin-bottom: 0; }
+@media (max-width: 800px) { .sec-intro { grid-template-columns: 1fr; gap: 8px; } }
+
+.chapter-header { margin-bottom: 48px; }
+.chapter-header .ch-eyebrow {
+  font-size: 12px; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 22px;
+  display: flex; align-items: center; gap: 14px;
+}
+.chapter-header .ch-eyebrow .ch-num {
+  font-family: 'Fraunces', serif; font-style: italic;
+  font-weight: 300; font-size: 14px;
+  letter-spacing: 0; text-transform: none;
+  color: var(--accent);
+}
+.chapter-header .ch-eyebrow::after {
+  content: ""; flex-grow: 1; height: 1px;
+  background: var(--rule); margin-left: 4px;
+}
+
+footer {
+  padding: 50px 0 36px;
+  border-top: 1px solid var(--rule);
+  margin-top: 70px; background: var(--bg-card);
+}
+footer .foot-inner {
+  display: flex; justify-content: space-between;
+  align-items: flex-end; flex-wrap: wrap; gap: 24px;
+}
+footer .sig {
+  font-family: 'Fraunces', serif; font-style: italic;
+  font-size: 14px; color: var(--ink-faint);
+}
+footer .meta {
+  font-size: 12px; color: var(--ink-faint); letter-spacing: 0.05em;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero h1, .hero .eyebrow, .hero-meta, .hero p.lede, .index-cards {
+  animation: fadeUp 0.7s ease-out backwards;
+}
+.hero .eyebrow { animation-delay: 0.05s; }
+.hero h1 { animation-delay: 0.15s; }
+.hero p.lede { animation-delay: 0.28s; }
+.hero-meta { animation-delay: 0.42s; }
+.index-cards { animation-delay: 0.55s; }
+
+@media print {
+  nav.top { display: none; }
+  section { page-break-inside: avoid; }
+  .hero { padding-top: 0; }
+}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="nav-inner">
+    <div class="brand">PesceAzzurro<span class="dot"></span>Report</div>
+    <ul>
+      <li><a href="#pesceazzurro" class="nav-pa">Sito principale</a></li>
+      <li><a href="#pesciutta" class="nav-pe">Pesciutta</a></li>
+      <li><a href="#shop" class="nav-sh">Shop</a></li>
+      <li><a href="#sintesi" class="nav-syn">Sintesi</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Report di sintesi</div>
+    <h1>Tre siti, un quadrimestre.</h1>
+    <p class="lede">
+      Quadro di pesceazzurro.com, pesciutta.it e dello shop online del marchio nel periodo gennaio – aprile 2026, confrontato con il quadrimestre precedente.
+    </p>
+
+    <div class="hero-meta">
+      <div><strong>Periodo</strong><span>1 gen – 30 apr 2026</span></div>
+      <div><strong>Confronto</strong><span>4 set 2025 – 1 gen 2026</span></div>
+      <div><strong>Proprietà</strong><span>Tre account GA4</span></div>
+      <div><strong>Fonte</strong><span>Google Analytics 4</span></div>
+    </div>
+
+    <div class="index-cards">
+      <a href="#pesceazzurro" class="idx-card pa">
+        <span class="idx-eyebrow">i. Sito principale</span>
+        <span class="idx-title">PesceAzzurro</span>
+        <span class="idx-desc">Sito istituzionale dei quattro ristoranti, recentemente rinnovato e ora integrato con lo shop online.</span>
+        <span class="idx-num">30.243<span>utenti attivi</span></span>
+      </a>
+      <a href="#pesciutta" class="idx-card pe">
+        <span class="idx-eyebrow">ii. Ristorante</span>
+        <span class="idx-title">Pesciutta</span>
+        <span class="idx-desc">Sito a pagina unica del ristorante "cuoco di mare" di Fano. Pubblico più che raddoppiato sul quadrimestre precedente.</span>
+        <span class="idx-num">1.422<span>utenti attivi</span></span>
+      </a>
+      <a href="#shop" class="idx-card sh">
+        <span class="idx-eyebrow">iii. E-commerce</span>
+        <span class="idx-title">Pesce Azzurro Shop</span>
+        <span class="idx-desc">Shop online dei sughi di pesce e della Moretta, oggi incorporato nel sito principale a pesceazzurro.com/shop/.</span>
+        <span class="idx-num">2.517<span>utenti attivi</span></span>
+      </a>
+    </div>
+
+    <div class="hero-rule"></div>
+  </div>
+</header>
+
+<!-- CAPITOLO I — PESCEAZZURRO -->
+<section id="pesceazzurro" class="chapter chapter-pesceazzurro">
+  <div class="wrap">
+
+    <div class="chapter-header">
+      <div class="ch-eyebrow">
+        <span class="ch-num">capitolo i.</span>
+        Sito principale
+      </div>
+      <h2>PesceAzzurro<span class="url">pesceazzurro.com</span></h2>
+      <p class="lede">
+        Il sito è stato rinnovato di recente e nel rinnovo è stato incorporato lo shop online del marchio. Tutti gli indicatori principali sono in crescita rispetto al quadrimestre precedente.
+      </p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="label">Utenti attivi</div>
+        <div class="value">30.243</div>
+        <span class="delta">2,2%</span>
+        <span class="delta-label">vs 29.604 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Nuovi utenti</div>
+        <div class="value">26.680</div>
+        <span class="delta">5,0%</span>
+        <span class="delta-label">vs 25.404 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Eventi totali</div>
+        <div class="value">315.700</div>
+        <span class="delta">8,2%</span>
+        <span class="delta-label">vs 291.640 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Tempo medio</div>
+        <div class="value">1′ 28″</div>
+        <span class="delta">4,9%</span>
+        <span class="delta-label">per utente attivo</span>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top: 48px;">
+      <span class="tag">Sul rinnovo del sito</span>
+      <p>Nel periodo analizzato il sito ha attraversato un rinnovo della piattaforma, con una struttura simile a quella precedente e con l'incorporazione dello shop all'interno del dominio principale. Nei rinnovi è frequente un calo di traffico nei mesi successivi: qui non è avvenuto.</p>
+    </div>
+
+    <div class="sec-intro" style="margin-top: 56px;">
+      <div class="num-side">i.1</div>
+      <div>
+        <h3 style="margin-top: 0;">Da dove arrivano le persone</h3>
+        <p>Il traffico arriva in misura quasi paritaria da accesso diretto e da ricerca organica su Google.</p>
+      </div>
+    </div>
+
+    <h4>Sessioni per sorgente</h4>
+    <div class="bars">
+      <div class="bar-row">
+        <span class="name">Diretto</span>
+        <span class="track"><span class="fill" style="width: 100%;"></span></span>
+        <span class="val">38.232</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Google organico</span>
+        <span class="track"><span class="fill warm" style="width: 98%;"></span></span>
+        <span class="val">37.671</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Bing organico</span>
+        <span class="track"><span class="fill" style="width: 1%;"></span></span>
+        <span class="val">192</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Yahoo (referral)</span>
+        <span class="track"><span class="fill" style="width: 0.8%;"></span></span>
+        <span class="val">156</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Instagram (social)</span>
+        <span class="track"><span class="fill" style="width: 0.7%;"></span></span>
+        <span class="val">137</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Facebook (referral)</span>
+        <span class="track"><span class="fill" style="width: 0.5%;"></span></span>
+        <span class="val">93</span>
+      </div>
+    </div>
+
+    <p>Il traffico diretto indica un brand riconoscibile: utenti che digitano l'indirizzo del sito o lo cercano per nome. La ricerca organica conferma un posizionamento Google maturo, soprattutto sulle query di marca legate alle sedi: "pesce azzurro rimini" (oltre 4.300 click nel periodo precedente), "pesce azzurro fano" (quasi 3.000), "pesce azzurro cattolica" (oltre 2.600).</p>
+
+    <div class="callout">
+      <span class="tag">Sui canali social</span>
+      <p>Le campagne Meta in essere sono di engagement (visualizzazioni, interazioni, awareness) e operano sulle piattaforme stesse, non come traffico verso il sito. Il loro contributo al traffico web è quindi limitato per disegno: il valore di queste attività si misura altrove.</p>
+    </div>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">i.2</div>
+      <div>
+        <h3 style="margin-top: 0;">Chi visita il sito</h3>
+        <p>Pubblico italiano nazionale, distribuito tra metropoli del Centro-Nord e bacino di prossimità.</p>
+      </div>
+    </div>
+
+    <h4>Top 10 città italiane</h4>
+    <div class="bars">
+      <div class="bar-row">
+        <span class="name">Milano</span>
+        <span class="track"><span class="fill" style="width: 100%;"></span></span>
+        <span class="val">5.661</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Roma</span>
+        <span class="track"><span class="fill" style="width: 85%;"></span></span>
+        <span class="val">4.816</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Bologna</span>
+        <span class="track"><span class="fill" style="width: 50%;"></span></span>
+        <span class="val">2.838</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Ancona</span>
+        <span class="track"><span class="fill warm" style="width: 30%;"></span></span>
+        <span class="val">1.680</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Torino</span>
+        <span class="track"><span class="fill" style="width: 29%;"></span></span>
+        <span class="val">1.625</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Rimini</span>
+        <span class="track"><span class="fill warm" style="width: 28%;"></span></span>
+        <span class="val">1.573</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Pesaro</span>
+        <span class="track"><span class="fill warm" style="width: 22%;"></span></span>
+        <span class="val">1.234</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Firenze</span>
+        <span class="track"><span class="fill" style="width: 20%;"></span></span>
+        <span class="val">1.119</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Cagliari</span>
+        <span class="track"><span class="fill" style="width: 18%;"></span></span>
+        <span class="val">1.016</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Fano</span>
+        <span class="track"><span class="fill warm" style="width: 15%;"></span></span>
+        <span class="val">830</span>
+      </div>
+    </div>
+
+    <p>Milano, Roma e Bologna in vetta indicano un pubblico che arriva da fuori bacino: turismo di destinazione. Le città del territorio (Ancona, Pesaro, Rimini, Fano) costituiscono la base locale.</p>
+
+    <div class="two-col">
+      <div>
+        <h4>Età</h4>
+        <table>
+          <thead><tr><th>Fascia</th><th class="num">Utenti</th></tr></thead>
+          <tbody>
+            <tr><td>45–54 anni</td><td class="num">3.364</td></tr>
+            <tr><td>35–44 anni</td><td class="num">3.192</td></tr>
+            <tr><td>25–34 anni</td><td class="num">2.455</td></tr>
+            <tr><td>55–64 anni</td><td class="num">2.372</td></tr>
+            <tr><td>65 e oltre</td><td class="num">1.454</td></tr>
+            <tr><td>18–24 anni</td><td class="num">914</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size: 14px;">Baricentro nella fascia 35–54, distribuzione ampia su tutte le età.</p>
+      </div>
+
+      <div>
+        <h4>Genere, lingua, paese</h4>
+        <table>
+          <thead><tr><th>Caratteristica</th><th class="num">Quota</th></tr></thead>
+          <tbody>
+            <tr><td>Donne</td><td class="num">52%</td></tr>
+            <tr><td>Uomini</td><td class="num">48%</td></tr>
+            <tr><td>Lingua italiana</td><td class="num">96%</td></tr>
+            <tr><td>Italia (utenti)</td><td class="num">29.447</td></tr>
+            <tr><td>San Marino</td><td class="num">385</td></tr>
+            <tr><td>Estero (varie)</td><td class="num">~410</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size: 14px;">Genere bilanciato, pubblico marcatamente italiano.</p>
+      </div>
+    </div>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">i.3</div>
+      <div>
+        <h3 style="margin-top: 0;">Le pagine più viste</h3>
+        <p>La gerarchia delle visite riflette le aspettative tipiche: menu del giorno, sede, prezzi.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Pagina</th>
+          <th class="num">Visualizzazioni</th>
+          <th class="num">Utenti</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="label">Ristorante Fano · menu del giorno</td><td class="num">28.169</td><td class="num">9.518</td></tr>
+        <tr><td class="label">Homepage</td><td class="num">26.303</td><td class="num">11.935</td></tr>
+        <tr><td class="label">Ristorante Senigallia · menu del giorno</td><td class="num">15.376</td><td class="num">5.114</td></tr>
+        <tr><td class="label">Ristorante Rimini · menu del giorno</td><td class="num">15.187</td><td class="num">5.493</td></tr>
+        <tr><td class="label">Ristorante Cattolica · menu del giorno</td><td class="num">7.635</td><td class="num">3.383</td></tr>
+        <tr><td class="label">Listino prezzi</td><td class="num">6.767</td><td class="num">4.829</td></tr>
+        <tr><td class="label">Menu da asporto</td><td class="num">2.059</td><td class="num">1.434</td></tr>
+        <tr><td class="label">Promozioni</td><td class="num">1.272</td><td class="num">853</td></tr>
+        <tr><td class="label">PesceAzzurro Drive</td><td class="num">971</td><td class="num">684</td></tr>
+        <tr><td class="label">Contatti</td><td class="num">762</td><td class="num">587</td></tr>
+      </tbody>
+    </table>
+
+    <p>La pagina del ristorante di Fano è la più vista in assoluto, oltre la home stessa. Il listino prezzi ha il tasso di abbandono più basso (5%): chi lo apre lo legge fino in fondo.</p>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">i.4</div>
+      <div>
+        <h3 style="margin-top: 0;">Permanenza e ritorno</h3>
+        <p>Tempo medio di 1 minuto e 28 secondi per utente, in crescita del 4,9%.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <h4>Nuovi e ritornanti</h4>
+        <p>I dati giornalieri mostrano una presenza costante di utenti che tornano: la curva dei ritornanti segue da vicino quella dei nuovi visitatori. È il segnale di un pubblico di abituali che consulta il sito con regolarità per il menu del giorno e le aperture.</p>
+      </div>
+      <div>
+        <h4>Stagionalità</h4>
+        <p>Negli ultimi trenta giorni del periodo i volumi giornalieri sono più che raddoppiati rispetto a gennaio. È il segnale anticipatore della stagione estiva: il pubblico inizia a informarsi con largo anticipo.</p>
+      </div>
+    </div>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">i.5</div>
+      <div>
+        <h3 style="margin-top: 0;">Tre prospettive di lavoro</h3>
+        <p>Tre direzioni operative per i prossimi mesi.</p>
+      </div>
+    </div>
+
+    <div class="persp-grid">
+      <div class="persp">
+        <div class="num">01</div>
+        <h4>Consolidare la nuova architettura</h4>
+        <p>Dopo il rinnovo, alcune pagine del vecchio impianto continuano a generare traffico in parallelo a quelle nuove. Un'attività di consolidamento tecnico permette di concentrare l'autorità SEO sulle pagine attuali.</p>
+      </div>
+      <div class="persp">
+        <div class="num">02</div>
+        <h4>Affinare la misurazione</h4>
+        <p>Una quota rilevante del traffico è etichettata come "diretto". Aggiungere parametri di tracciamento ai link condivisi (social, newsletter, messaggi) permette di distinguere meglio i canali.</p>
+      </div>
+      <div class="persp">
+        <div class="num">03</div>
+        <h4>Pianificare la stagione</h4>
+        <p>I dati di aprile mostrano un pubblico che si attiva in anticipo. Costruire ora il calendario editoriale e promozionale per maggio–settembre — menu, eventi, comunicazioni territoriali — accompagna un'onda già in corso.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CAPITOLO II — PESCIUTTA -->
+<section id="pesciutta" class="chapter chapter-pesciutta">
+  <div class="wrap">
+
+    <div class="chapter-header">
+      <div class="ch-eyebrow">
+        <span class="ch-num">capitolo ii.</span>
+        Ristorante
+      </div>
+      <h2>Pesciutta<span class="url">pesciutta.it</span></h2>
+      <p class="lede">
+        Sito a pagina unica del ristorante "cuoco di mare" di Fano. Pubblico più che raddoppiato rispetto al quadrimestre precedente, engagement medio in crescita.
+      </p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="label">Utenti attivi</div>
+        <div class="value">1.422</div>
+        <span class="delta">126,8%</span>
+        <span class="delta-label">vs 627 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Nuovi utenti</div>
+        <div class="value">1.401</div>
+        <span class="delta">131,9%</span>
+        <span class="delta-label">vs 604 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Eventi totali</div>
+        <div class="value">7.645</div>
+        <span class="delta">139,2%</span>
+        <span class="delta-label">vs 3.196 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Tempo medio</div>
+        <div class="value">1′ 12″</div>
+        <span class="delta">37,6%</span>
+        <span class="delta-label">per utente attivo</span>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top: 48px;">
+      <span class="tag">Lettura</span>
+      <p>La crescita riguarda tutti gli indicatori principali. Il tempo medio per utente è cresciuto del 38%: più traffico e più qualificato.</p>
+    </div>
+
+    <div class="sec-intro" style="margin-top: 56px;">
+      <div class="num-side">ii.1</div>
+      <div>
+        <h3 style="margin-top: 0;">I canali che portano traffico</h3>
+        <p>Su Pesciutta le campagne Meta a pagamento sono orientate al traffico web, con effetto visibile.</p>
+      </div>
+    </div>
+
+    <h4>Sessioni per sorgente</h4>
+    <div class="bars">
+      <div class="bar-row">
+        <span class="name">Diretto</span>
+        <span class="track"><span class="fill" style="width: 100%;"></span></span>
+        <span class="val">1.710</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Google organico</span>
+        <span class="track"><span class="fill warm" style="width: 17%;"></span></span>
+        <span class="val">298</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Facebook (paid)</span>
+        <span class="track"><span class="fill warm" style="width: 5%;"></span></span>
+        <span class="val">90</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Instagram (social)</span>
+        <span class="track"><span class="fill" style="width: 2.5%;"></span></span>
+        <span class="val">45</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Instagram (paid)</span>
+        <span class="track"><span class="fill warm" style="width: 1.5%;"></span></span>
+        <span class="val">28</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Facebook (referral)</span>
+        <span class="track"><span class="fill" style="width: 0.8%;"></span></span>
+        <span class="val">14</span>
+      </div>
+    </div>
+
+    <p>Le campagne Facebook e Instagram a pagamento hanno generato 118 sessioni nel quadrimestre, da zero del periodo precedente. Si aggiungono alle 45 sessioni del social organico.</p>
+
+    <p>La ricerca organica Google porta 51 utenti ma con un tempo medio di quasi 200 secondi sul sito, quattro volte la media. Canale piccolo ma di alta qualità.</p>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">ii.2</div>
+      <div>
+        <h3 style="margin-top: 0;">Profilo del pubblico</h3>
+        <p>Pubblico metropolitano del Centro-Nord con base locale a Fano e dintorni.</p>
+      </div>
+    </div>
+
+    <h4>Top 10 città italiane</h4>
+    <div class="bars">
+      <div class="bar-row">
+        <span class="name">Milano</span>
+        <span class="track"><span class="fill" style="width: 100%;"></span></span>
+        <span class="val">208</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Roma</span>
+        <span class="track"><span class="fill" style="width: 83%;"></span></span>
+        <span class="val">172</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Fano</span>
+        <span class="track"><span class="fill warm" style="width: 64%;"></span></span>
+        <span class="val">133</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Pesaro</span>
+        <span class="track"><span class="fill warm" style="width: 49%;"></span></span>
+        <span class="val">102</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Ancona</span>
+        <span class="track"><span class="fill warm" style="width: 46%;"></span></span>
+        <span class="val">95</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Venezia</span>
+        <span class="track"><span class="fill" style="width: 41%;"></span></span>
+        <span class="val">85</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Bologna</span>
+        <span class="track"><span class="fill" style="width: 33%;"></span></span>
+        <span class="val">69</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Iesi</span>
+        <span class="track"><span class="fill warm" style="width: 12%;"></span></span>
+        <span class="val">24</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Firenze</span>
+        <span class="track"><span class="fill" style="width: 11%;"></span></span>
+        <span class="val">23</span>
+      </div>
+      <div class="bar-row">
+        <span class="name">Torino</span>
+        <span class="track"><span class="fill" style="width: 11%;"></span></span>
+        <span class="val">22</span>
+      </div>
+    </div>
+
+    <p>Milano, Roma e Fano in testa: equilibrio tra metropoli e territorio. Da segnalare la presenza di Venezia in sesta posizione, bacino interessante per comunicazioni mirate.</p>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">ii.3</div>
+      <div>
+        <h3 style="margin-top: 0;">Comportamento sul sito</h3>
+        <p>Sito a pagina unica con scorrimento. Gli indicatori vanno letti in questa chiave.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Comportamento</th>
+          <th class="num">Eventi</th>
+          <th class="num">Per utente</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="label">Visualizzazione pagina</td><td class="num">2.532</td><td class="num">1,78</td></tr>
+        <tr><td class="label">Inizio sessione</td><td class="num">2.198</td><td class="num">1,55</td></tr>
+        <tr><td class="label">Prima visita</td><td class="num">1.401</td><td class="num">0,99</td></tr>
+        <tr><td class="label">Coinvolgimento attivo</td><td class="num">897</td><td class="num">0,63</td></tr>
+        <tr><td class="label">Scorrimento della pagina</td><td class="num">475</td><td class="num">0,33</td></tr>
+        <tr><td class="label">Click su elementi (CTA)</td><td class="num">142</td><td class="num">0,10</td></tr>
+      </tbody>
+    </table>
+
+    <p>Un terzo dei visitatori scorre la pagina, uno su dieci clicca su un elemento attivo (prenotazione, contatti, mappa). Per un single-page sono indicatori positivi.</p>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">ii.4</div>
+      <div>
+        <h3 style="margin-top: 0;">Tre prospettive di lavoro</h3>
+        <p>Le possibili linee di sviluppo nei prossimi mesi.</p>
+      </div>
+    </div>
+
+    <div class="persp-grid">
+      <div class="persp">
+        <div class="num">01</div>
+        <h4>Costruire il ritorno</h4>
+        <p>Il 98% degli utenti del quadrimestre è arrivato per la prima volta. L'attrazione funziona; ora si tratta di dare motivi per tornare: newsletter, social organici, scheda Google Business, recensioni.</p>
+      </div>
+      <div class="persp">
+        <div class="num">02</div>
+        <h4>Coltivare Google</h4>
+        <p>La ricerca organica porta poco traffico ma di alta qualità. Investire su contenuti che possano emergere su Google amplia un canale solido in modo organico.</p>
+      </div>
+      <div class="persp">
+        <div class="num">03</div>
+        <h4>Misurare il passaparola</h4>
+        <p>Il diretto è l'88% del traffico: in larga parte passaparola, link su WhatsApp, QR code in sala. Aggiungere parametri ai link distribuiti permette di capire quali iniziative funzionano.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CAPITOLO III — SHOP -->
+<section id="shop" class="chapter chapter-shop">
+  <div class="wrap">
+
+    <div class="chapter-header">
+      <div class="ch-eyebrow">
+        <span class="ch-num">capitolo iii.</span>
+        E-commerce
+      </div>
+      <h2>Pesce Azzurro Shop<span class="url">pesceazzurroshop.com → pesceazzurro.com/shop/</span></h2>
+      <p class="lede">
+        Lo shop online dei sughi di pesce e della Moretta è oggi incorporato nel sito principale. I dati di questa sezione si riferiscono al dominio dedicato pesceazzurroshop.com nella sua fase finale, prima del trasloco.
+      </p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="label">Utenti totali</div>
+        <div class="value">2.517</div>
+        <span class="delta neutral">−27%</span>
+        <span class="delta-label">vs 3.461 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Nuovi utenti</div>
+        <div class="value">2.476</div>
+        <span class="delta neutral">−27%</span>
+        <span class="delta-label">vs 3.382 periodo prec.</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Pagine viste</div>
+        <div class="value">7.849</div>
+        <span class="delta neutral">→</span>
+        <span class="delta-label">su 4 mesi</span>
+      </div>
+      <div class="kpi">
+        <div class="label">Ordini effettuati</div>
+        <div class="value">~22</div>
+        <span class="delta neutral">→</span>
+        <span class="delta-label">nel quadrimestre</span>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top: 48px;">
+      <span class="tag">Contesto</span>
+      <p>Il quadrimestre coincide con la fase di transizione: il dominio dedicato ha rallentato in modo fisiologico mentre lo shop veniva preparato per l'integrazione nel sito principale. Da oggi il catalogo vive su pesceazzurro.com/shop/, all'interno dell'ecosistema del marchio.</p>
+    </div>
+
+    <div class="sec-intro" style="margin-top: 56px;">
+      <div class="num-side">iii.1</div>
+      <div>
+        <h3 style="margin-top: 0;">Cosa cercavano i visitatori</h3>
+        <p>La Moretta è il prodotto più visto, seguita dai sughi di pesce.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Pagina</th>
+          <th class="num">Visualizzazioni</th>
+          <th class="num">Utenti</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="label">Home shop</td><td class="num">2.051</td><td class="num">1.253</td></tr>
+        <tr><td class="label">Moretta fanese</td><td class="num">943</td><td class="num">544</td></tr>
+        <tr><td class="label">Sughi di pesce (categoria)</td><td class="num">294</td><td class="num">146</td></tr>
+        <tr><td class="label">Carrello</td><td class="num">291</td><td class="num">174</td></tr>
+        <tr><td class="label">Sugo Ragù Bianco di Pesce</td><td class="num">267</td><td class="num">166</td></tr>
+        <tr><td class="label">Cassa / checkout</td><td class="num">179</td><td class="num">95</td></tr>
+        <tr><td class="label">Liquori (categoria)</td><td class="num">175</td><td class="num">138</td></tr>
+        <tr><td class="label">Dove trovare i sughi</td><td class="num">169</td><td class="num">142</td></tr>
+        <tr><td class="label">Sugo Scoglio Bianco di Pesce</td><td class="num">161</td><td class="num">105</td></tr>
+        <tr><td class="label">Sugo alla Marinara</td><td class="num">151</td><td class="num">106</td></tr>
+      </tbody>
+    </table>
+
+    <p>La Moretta fanese raccoglie quasi mille visualizzazioni di pagina nel quadrimestre, seconda solo all'home page: prodotto a forte identità territoriale e candidato naturale ad aprire la nuova fase dello shop. Il blog ha continuato a portare traffico (l'articolo sul dragaggio dei fondali porta 70 visualizzazioni con tasso di lettura completo).</p>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">iii.2</div>
+      <div>
+        <h3 style="margin-top: 0;">Il funnel dal sito principale</h3>
+        <p>Nel quadrimestre 125 sessioni dello shop sono arrivate da pesceazzurro.com, contro 6 del periodo precedente.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Sorgente</th>
+          <th class="num">Sessioni att.</th>
+          <th class="num">Sessioni prec.</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="label">Google (organico)</td><td class="num">1.222</td><td class="num">1.904</td></tr>
+        <tr><td class="label">pesceazzurro.com (referral)</td><td class="num">125</td><td class="num">6</td></tr>
+        <tr><td class="label">Facebook mobile</td><td class="num">124</td><td class="num">344</td></tr>
+        <tr><td class="label">Facebook (varie)</td><td class="num">46</td><td class="num">93</td></tr>
+        <tr><td class="label">Bing organico</td><td class="num">11</td><td class="num">17</td></tr>
+        <tr><td class="label">PayPal (post-pagamento)</td><td class="num">7</td><td class="num">5</td></tr>
+      </tbody>
+    </table>
+
+    <p>Il dato indica che il funnel tra sito principale e shop si stava già rafforzando. L'incorporazione tecnica completa un movimento già in corso.</p>
+
+    <div class="sec-intro" style="margin-top: 64px;">
+      <div class="num-side">iii.3</div>
+      <div>
+        <h3 style="margin-top: 0;">Tre direzioni per la nuova fase</h3>
+        <p>Lo shop oggi vive su pesceazzurro.com/shop/, con un pubblico mensile dieci volte superiore a quello del dominio dedicato.</p>
+      </div>
+    </div>
+
+    <div class="persp-grid">
+      <div class="persp">
+        <div class="num">01</div>
+        <h4>Campagna Meta dedicata</h4>
+        <p>Costruire una campagna Meta a pagamento orientata al traffico verso lo shop integrato. Prodotto-magnete identificato (la Moretta), pubblico tipico chiaro (Milano, Roma, Bologna, Veneto, fascia 35–54), dominio ora più solido.</p>
+      </div>
+      <div class="persp">
+        <div class="num">02</div>
+        <h4>Cross-link interni</h4>
+        <p>Il sito principale porta oltre 30.000 utenti mensili: solo una piccola frazione raggiunge lo shop. Inserire richiami all'acquisto in homepage, listino prezzi e pagine ristoranti converte una parte del pubblico già presente.</p>
+      </div>
+      <div class="persp">
+        <div class="num">03</div>
+        <h4>Valorizzare la Moretta</h4>
+        <p>Prodotto a forte identità territoriale e già magnete di traffico. Comunicarla come prodotto di apertura — campagne dedicate, contenuti editoriali, packaging-regalo — è la via più diretta per riportare lo shop nella conversazione del pubblico.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SINTESI -->
+<section id="sintesi" class="chapter">
+  <div class="wrap">
+
+    <div class="chapter-header" style="--accent: var(--sea);">
+      <div class="ch-eyebrow" style="color: var(--sea);">
+        <span class="ch-num" style="color: var(--sea);">in chiusura.</span>
+        Sintesi
+      </div>
+      <h2>Tre siti, tre fasi.</h2>
+      <p class="lede">
+        I tre siti si trovano in fasi diverse del proprio ciclo. Il sito principale è in consolidamento dopo il rinnovo, Pesciutta in affermazione, lo shop in una nuova fase dentro il dominio principale.
+      </p>
+    </div>
+
+    <div class="two-col" style="gap: 48px;">
+      <div>
+        <h4>Cosa hanno in comune</h4>
+        <p>Tutti e tre intercettano un pubblico italiano adulto, distribuito tra metropoli del Centro-Nord e bacino di prossimità. Milano, Roma e Bologna ricorrono in vetta in tutti e tre i casi: PesceAzzurro è percepito come destinazione, non come servizio di prossimità.</p>
+        <p>I canali principali sono in ogni caso traffico diretto e ricerca organica, indicatori di un brand con autorità di dominio costruita nel tempo.</p>
+      </div>
+      <div>
+        <h4>Le tre velocità</h4>
+        <p>Il sito principale richiede oggi <strong>presidio</strong>: continuità, consolidamento tecnico, pianificazione stagionale.</p>
+        <p>Pesciutta richiede <strong>fidelizzazione</strong>: trasformare l'audience nuova in pubblico ricorrente.</p>
+        <p>Lo shop richiede <strong>rilancio</strong>: una campagna Meta dedicata, link interni dal sito principale, valorizzazione della Moretta.</p>
+      </div>
+    </div>
+
+    <div class="callout sea" style="margin-top: 48px;">
+      <span class="tag">Lettura complessiva</span>
+      <p>Il quadro è positivo dove ci si attende crescita (sito principale, Pesciutta) e ordinato dove c'è stata transizione (shop). La stagione estiva è il momento naturale per dare seguito alle prospettive operative tracciate per ciascun sito.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-inner">
+      <div class="sig">PesceAzzurro · Report di sintesi · gennaio – aprile 2026</div>
+      <div class="meta">Tre proprietà GA4 · pesceazzurro.com · pesciutta.it · pesceazzurroshop.com</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
